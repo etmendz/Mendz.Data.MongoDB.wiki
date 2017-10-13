@@ -4,7 +4,7 @@ Mendz.Data.MongoDB provides a generic Mendz.Data-aware context for MongoDB.
 Name | Description
 ---- | -----------
 [MongoDbDataContext](https://github.com/etmendz/Mendz.Data.MongoDB/wiki/MongoDbDataContext) | Provides the database context for MongoDB.
-[MongoDbDataSettingOption](https://github.com/etmendz/Mendz.Data.MongoDB/wiki/MongodDbDataSettingOption) | Provides the data setting options for MongoDB access.
+[MongoDbDataSettingOption](https://github.com/etmendz/Mendz.Data.MongoDB/wiki/MongoDbDataSettingOption) | Provides the data setting options for MongoDB access.
 ## Announcements
 Date | Description
 ---- | -----------
