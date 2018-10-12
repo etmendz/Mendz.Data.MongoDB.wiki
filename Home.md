@@ -12,7 +12,5 @@ Name | Description
 ---- | -----------
 [MongoDbDataContext](https://github.com/etmendz/Mendz.Data.MongoDB/wiki/MongoDbDataContext) | Provides the database context for MongoDB.
 [MongoDbDataSettingOption](https://github.com/etmendz/Mendz.Data.MongoDB/wiki/MongoDbDataSettingOption) | Provides the data setting options for MongoDB access.
-## Examples
-*Coming soon...*
 ## Download
 [NuGet package](https://www.nuget.org/packages/Mendz.Data.MongoDB/)
