@@ -5,7 +5,9 @@ Name | Description
 ---- | -----------
 MongoDbDataContext() | Initializes a MongoDbDataContext.
 ## Properties
-None.
+Name | Description
+---- | -----------
+IClientSessionHandle Session | Gets the client session handle.
 ## Inherited Properties
 Name | Description
 ---- | -----------
@@ -13,7 +15,11 @@ IMongoDatabase Context | Gets the context instance.
 ## Methods
 Name | Description
 ---- | -----------
-None.
+BeginTransaction() | Begins a transaction.
+EndTransaction() | Ends a transaction.
+BeginTransactionAsync() | Begins a transaction asynchronously.
+EndTransactionAsyn() | Ends a transaction asynchronously.
+
 ## Inherited Methods
 Name | Description
 ---- | -----------
