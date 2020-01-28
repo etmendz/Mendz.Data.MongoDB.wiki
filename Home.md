@@ -3,7 +3,7 @@ Mendz.Data.MongoDB provides a generic Mendz.Data-aware context for MongoDB.
 ## Announcements
 Date | Description
 ---- | -----------
-1/27/2020 | Released 1.2.0.
+1/27/2020 | Released 1.2.0. Note breaking changes: the Session and Transaction properties now have properly declared "protected set" features.
 10/12/2018 | Released 1.1.0.
 10/11/2018 | Released 1.0.3.
 6/7/2018 | Released 1.0.2.
