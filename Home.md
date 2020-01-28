@@ -3,6 +3,7 @@ Mendz.Data.MongoDB provides a generic Mendz.Data-aware context for MongoDB.
 ## Announcements
 Date | Description
 ---- | -----------
+1/27/2020 | Released 1.2.0.
 10/12/2018 | Released 1.1.0.
 10/11/2018 | Released 1.0.3.
 6/7/2018 | Released 1.0.2.
